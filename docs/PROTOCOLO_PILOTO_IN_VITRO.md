@@ -40,7 +40,7 @@
 
 ## 3. Decisões Fechadas para Cotação (Linha de Base v1.0)
 
-*Nota: As decisões finais abaixo adotam integralmente as recomendações iniciais como linha de base v1.0 para emissão da cotação ao fornecedor.*
+*Nota: As decisões finais abaixo adotam integralmente as recomendações iniciais como linha de base v1.0 para emissão da cotação ([COTACAO_FORNECEDOR_RFQ.md](./COTACAO_FORNECEDOR_RFQ.md)).*
 
 | Decisão | Opções | Recomendação Inicial | Decisão Final (v1.0) |
 | :--- | :--- | :--- | :--- |
