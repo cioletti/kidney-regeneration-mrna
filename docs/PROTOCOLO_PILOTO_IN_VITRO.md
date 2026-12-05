@@ -33,21 +33,23 @@
 
 ## 2. Status e Escopo da Prova de Conceito
 
-- **Status:** O pacote atual permite solicitar orçamentos e planejar a etapa experimental, mas requer **verificação independente das sequências** e **definição de 6 decisões operacionais** com o laboratório/fornecedor antes da encomenda.
+- **Status:** Verificação independente das sequências concluída e registrada em [verificacao_independente_sequencias.md](../results/verificacao_independente_sequencias.md) (executada por [02_verificacao_independente_sequencias.py](../scripts/02_verificacao_independente_sequencias.py)). As 6 decisões operacionais foram fechadas na linha de base **v1.0 para cotação** (adotando as recomendações iniciais), restando apenas a aprovação da CDS otimizada de `SOX9` proposta pelo fornecedor e a varredura de sítios *BspQI*/*SapI* no plasmídeo completo (incluindo o vetor) antes da assinatura final do pedido.
 - **Escopo:** Testar em células tubulares renais humanas (**HK-2**, idealmente validadas em **RPTEC**) desafiadas com TGF-$\beta$1 se a entrega combinada de `SOX9` + `HNF4A` e o silenciamento de `ACTA2` modulam marcadores de fibrose e maturação tubular. Não inclui modelo animal nesta fase.
 
 ---
 
-## 3. Decisões Pendentes (Pauta com o Pesquisador / Fornecedor)
+## 3. Decisões Fechadas para Cotação (Linha de Base v1.0)
 
-| Decisão | Opções | Recomendação Inicial | Decisão Final |
+*Nota: As decisões finais abaixo adotam integralmente as recomendações iniciais como linha de base v1.0 para emissão da cotação ao fornecedor.*
+
+| Decisão | Opções | Recomendação Inicial | Decisão Final (v1.0) |
 | :--- | :--- | :--- | :--- |
-| **Otimização de códons do SOX9** | Manter CDS nativa (GC 67,8%) ou otimizar para GC ~55–60% | Otimizar; aprovar CDS antes do pedido confirmando 509 aa | A definir |
-| **Desenho do siRNA** | 19 nt + saliência 3' (`UU`/`dTdT`) ou 21 nt | 19 nt + saliência (formato padrão dos fornecedores) | A definir |
-| **Modificações do siRNA** | Duplex simples ou estabilizado (`2'-OMe`/`2'-F`) | Solicitar ambas as versões para os 2–3 melhores candidatos | A definir |
-| **Tag nas proteínas** | Sem tag ou tag `HA`/`FLAG` em lote piloto | Lote pequeno com tag para confirmar expressão por Western/IF | A definir |
-| **Escala e pureza** | Grau pesquisa (100 µg–1 mg, coluna/sílica) ou alta pureza (HPLC) | Pesquisa inicialmente; HPLC se houver resposta de interferon | A definir |
-| **Entrega e linhagem** | Lipofectamine MessengerMAX/RNAiMAX em HK-2 (validação RPTEC) | Conforme descrito; sem LNP nesta fase *in vitro* | A definir |
+| **Otimização de códons do SOX9** | Manter CDS nativa (GC 67,8%) ou otimizar para GC ~55–60% | Otimizar; aprovar CDS antes do pedido confirmando 509 aa | **Adotada: Otimizar para GC ~55–60%** (fornecedor envia CDS para aprovação pré-síntese; confirmar 509 aa e ausência de *BspQI*/*SapI*) |
+| **Desenho do siRNA** | 19 nt + saliência 3' (`UU`/`dTdT`) ou 21 nt | 19 nt + saliência (formato padrão dos fornecedores) | **Adotada: 19 nt + saliência 3' `dTdT` (ou `UU`)** para os 3 melhores candidatos validados por BLAST (**Rank 4 / pos. 272**, **Rank 5 / pos. 452** e **Rank 2 / pos. 944**) |
+| **Modificações do siRNA** | Duplex simples ou estabilizado (`2'-OMe`/`2'-F`) | Solicitar ambas as versões para os 2–3 melhores candidatos | **Adotada: Solicitar ambas as versões** (duplex simples + estabilizado `2'-OMe`/`2'-F`) dos 3 candidatos selecionados |
+| **Tag nas proteínas** | Sem tag ou tag `HA`/`FLAG` em lote piloto | Lote pequeno com tag para confirmar expressão por Western/IF | **Adotada: Lote pequeno piloto com tag C-terminal (`HA` ou `FLAG` antes do códon de parada)** + lote principal sem tag |
+| **Escala e pureza** | Grau pesquisa (100 µg–1 mg, coluna/sílica) ou alta pureza (HPLC) | Pesquisa inicialmente; HPLC se houver resposta de interferon | **Adotada: Grau pesquisa (100 µg–1 mg, coluna/sílica)** inicialmente + linha opcional de HPLC na cotação caso haja resposta de interferon no piloto |
+| **Entrega e linhagem** | Lipofectamine MessengerMAX/RNAiMAX em HK-2 (validação RPTEC) | Conforme descrito; sem LNP nesta fase *in vitro* | **Adotada: Lipofectamine MessengerMAX (mRNA) e RNAiMAX (siRNA) em HK-2** (validação em RPTEC); RNA nu sem LNP nesta fase |
 
 ---
 
@@ -139,12 +141,12 @@
 ## 7. Verificação Independente e Riscos Científicos
 
 ### Checklist de Verificação Pré-Pedido
-- [ ] Alinhar as CDS dos arquivos FASTA contra `NM_000346.4` (`SOX9`) e `NM_000457.6` (`HNF4A`) e confirmar tradução exata (509 aa e 474 aa).
-- [ ] Confirmar que a alteração silenciosa em `HNF4A` removeu o sítio *BspQI* interno sem alterar a sequência proteica.
-- [ ] Varrer o plasmídeo completo (inserto + vetor) quanto a sítios *BspQI*/*SapI* extras.
-- [ ] Confirmar o motivo de início de transcrição no promotor T7.
-- [ ] Alinhar os 5 candidatos de `ACTA2_siRNA_candidates.csv` com `NM_001613.4` e realizar BLAST completo no transcriptoma humano.
-- [ ] Caso haja otimização de códons, repetir todas as verificações na nova CDS.
+- [x] Alinhar as CDS dos arquivos FASTA contra `NM_000346.4` (`SOX9`) e `NM_000457.6` (`HNF4A`) e confirmar tradução exata: **verificado (`SOX9` = 1.530 nt / 509 aa, GC 67,78%; `HNF4A` = 1.425 nt / 474 aa, GC 59,79%; 100% de identidade proteica)**.
+- [x] Confirmar que a alteração silenciosa em `HNF4A` removeu o sítio *BspQI* interno sem alterar a sequência proteica: **verificado (`GCTCTTC` na posição 1077 da CDS nativa de `NM_000457.6` removido por mutação silenciosa na posição CDS 1083 `C→T`, códon 361 `TTC→TTT` = Phe; apenas 1 sítio *BspQI* na extremidade 3' do cassete)**.
+- [ ] Varrer o plasmídeo completo (inserto + vetor) quanto a sítios *BspQI*/*SapI* extras *(pendente do mapa completo do vetor escolhido pelo fornecedor; os cassetes/insertos FASTA já foram verificados com apenas 1 sítio 3' e geometria de corte validada deixando fita molde `5'-TTTT...` pura)*.
+- [x] Confirmar o motivo de início de transcrição no promotor T7: **verificado (`TAATACGACTCACTATA` seguido imediatamente por `AG` nas posições +1/+2 para CleanCap AG, seguido de 5' UTR + Kozak `GCCACC`)**.
+- [x] Alinhar os 5 candidatos de `ACTA2_siRNA_candidates.csv` com `NM_001613.4` e realizar BLAST completo no transcriptoma humano: **verificado (`5/5` com match exato 21/21 nt na CDS de `NM_001613.4`; matriz contra parálogos de actina e `blastn` em `refseq_rna` humano executados; Top 3 selecionados: Rank 4 / pos. 272, Rank 5 / pos. 452 e Rank 2 / pos. 944; Rank 3 e Rank 1 descartados por reatividade cruzada com `ACTB`/`ACTG2`; sequência legada do notebook 04 confirmada obsoleta)**.
+- [ ] Caso haja otimização de códons, repetir todas as verificações na nova CDS *(obrigatório após recebimento da CDS otimizada de `SOX9` proposta pelo fornecedor, antes da síntese)*.
 
 ### Riscos Científicos para Discussão com o Laboratório
 

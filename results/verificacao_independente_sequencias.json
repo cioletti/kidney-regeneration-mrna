@@ -1,0 +1,2610 @@
+{
+  "timestamp_utc": "2026-12-05T19:25:23.188543+00:00",
+  "mrna_templates": {
+    "SOX9": {
+      "fasta_file": "SOX9_IVT_DNA_template.fasta",
+      "fasta_header": "SOX9_IVT_DNA_template | source=NM_000346.4 | CDS=1530nt | Total=1844nt | BspQI_sites=1",
+      "total_length_nt": 1844,
+      "refseq_id": "NM_000346.4",
+      "refseq_cds_coords_1based": [
+        373,
+        1902
+      ],
+      "refseq_cds_len_nt": 1530,
+      "template_cds_len_nt": 1530,
+      "template_cds_gc_pct": 67.78,
+      "refseq_cds_gc_pct": 67.78,
+      "t7_promoter_ok": true,
+      "cleancap_ag_ok": true,
+      "utr5_kozak_ok": true,
+      "utr3_polya_bspqi_suffix_ok": true,
+      "cds_starts_atg": true,
+      "cds_stop_codon": "TGA",
+      "cds_ends_stop": true,
+      "cds_divisible_by_3": true,
+      "internal_stop_codons": 0,
+      "protein_len_aa": 509,
+      "expected_aa_len": 509,
+      "protein_100pct_identical_to_refseq": true,
+      "nucleotide_diffs_vs_refseq_cds": [],
+      "refseq_cds_bspqi_sites": {
+        "fwd_GCTCTTC_1based": [],
+        "rev_GAAGAGC_1based": [],
+        "total_sites": 0,
+        "biopython_top_strand_cuts_1based": []
+      },
+      "template_cds_bspqi_sites": {
+        "fwd_GCTCTTC_1based": [],
+        "rev_GAAGAGC_1based": [],
+        "total_sites": 0,
+        "biopython_top_strand_cuts_1based": []
+      },
+      "full_cassette_bspqi_sites": {
+        "fwd_GCTCTTC_1based": [],
+        "rev_GAAGAGC_1based": [
+          1838
+        ],
+        "total_sites": 1,
+        "biopython_top_strand_cuts_1based": [
+          1834
+        ]
+      },
+      "silent_bspqi_removal_verified": true,
+      "bspqi_cleavage_geometry": {
+        "top_strand_cut_1based": [
+          1834
+        ],
+        "linearized_top_polyA_terminal_len": 67,
+        "linearized_top_last_15nt": "AAAAAAAAAAAAAAA",
+        "bottom_template_5prime_after_cut": "TTTTTTTTTTTTTTTT",
+        "bottom_template_starts_pure_T": true
+      },
+      "overall_pass": true
+    },
+    "HNF4A": {
+      "fasta_file": "HNF4A_IVT_DNA_template.fasta",
+      "fasta_header": "HNF4A_IVT_DNA_template | source=NM_000457.6 | CDS=1425nt | Total=1739nt | BspQI_sites=1",
+      "total_length_nt": 1739,
+      "refseq_id": "NM_000457.6",
+      "refseq_cds_coords_1based": [
+        135,
+        1559
+      ],
+      "refseq_cds_len_nt": 1425,
+      "template_cds_len_nt": 1425,
+      "template_cds_gc_pct": 59.79,
+      "refseq_cds_gc_pct": 59.86,
+      "t7_promoter_ok": true,
+      "cleancap_ag_ok": true,
+      "utr5_kozak_ok": true,
+      "utr3_polya_bspqi_suffix_ok": true,
+      "cds_starts_atg": true,
+      "cds_stop_codon": "TAG",
+      "cds_ends_stop": true,
+      "cds_divisible_by_3": true,
+      "internal_stop_codons": 0,
+      "protein_len_aa": 474,
+      "expected_aa_len": 474,
+      "protein_100pct_identical_to_refseq": true,
+      "nucleotide_diffs_vs_refseq_cds": [
+        {
+          "cds_pos_1based": 1083,
+          "ref_base": "C",
+          "tpl_base": "T",
+          "codon_pos_1based": 361,
+          "ref_codon": "TTC",
+          "tpl_codon": "TTT",
+          "aa_ref": "F",
+          "aa_tpl": "F",
+          "silent": true
+        }
+      ],
+      "refseq_cds_bspqi_sites": {
+        "fwd_GCTCTTC_1based": [
+          1077
+        ],
+        "rev_GAAGAGC_1based": [],
+        "total_sites": 1,
+        "biopython_top_strand_cuts_1based": [
+          1085
+        ]
+      },
+      "template_cds_bspqi_sites": {
+        "fwd_GCTCTTC_1based": [],
+        "rev_GAAGAGC_1based": [],
+        "total_sites": 0,
+        "biopython_top_strand_cuts_1based": []
+      },
+      "full_cassette_bspqi_sites": {
+        "fwd_GCTCTTC_1based": [],
+        "rev_GAAGAGC_1based": [
+          1733
+        ],
+        "total_sites": 1,
+        "biopython_top_strand_cuts_1based": [
+          1729
+        ]
+      },
+      "silent_bspqi_removal_verified": true,
+      "bspqi_cleavage_geometry": {
+        "top_strand_cut_1based": [
+          1729
+        ],
+        "linearized_top_polyA_terminal_len": 67,
+        "linearized_top_last_15nt": "AAAAAAAAAAAAAAA",
+        "bottom_template_5prime_after_cut": "TTTTTTTTTTTTTTTT",
+        "bottom_template_starts_pure_T": true
+      },
+      "overall_pass": true
+    }
+  },
+  "sirna_verification": {
+    "acta2_refseq": {
+      "id": "NM_001613.4",
+      "length_nt": 1349,
+      "cds_coords_1based": [
+        67,
+        1200
+      ],
+      "cds_len_nt": 1134,
+      "protein_len_aa": 377
+    },
+    "candidates": [
+      {
+        "Rank": 1,
+        "qid": "Cand_1_pos329",
+        "Pos_NM_001613_4": 329,
+        "pos_convention_detected": "0-based",
+        "exact_hits_1based_NM_001613_4": [
+          330
+        ],
+        "exact_hits_0based_NM_001613_4": [
+          329
+        ],
+        "inside_ACTA2_CDS": true,
+        "Score_Reynolds": 10,
+        "GC_pct_csv": 42.9,
+        "GC_pct_computed": 42.86,
+        "Sense_5to3_RNA": "GCACCACUCUUUCUACAAUGA",
+        "Guide_Antisense_5to3_RNA": "UCAUUGUAGAAAGAGUGGUGC",
+        "guide_is_exact_rc": true,
+        "duplex_19_plus_2": {
+          "sense_19_core_5to3_RNA": "ACCACUCUUUCUACAAUGA",
+          "guide_19_core_5to3_RNA": "UCAUUGUAGAAAGAGUGGU",
+          "sense_19_plus_dTdT": "ACCACUCUUUCUACAAUGAdTdT",
+          "guide_19_plus_dTdT": "UCAUUGUAGAAAGAGUGGUdTdT",
+          "sense_19_plus_UU": "ACCACUCUUUCUACAAUGAUU",
+          "guide_19_plus_UU": "UCAUUGUAGAAAGAGUGGUUU"
+        },
+        "guide_5prime_nt": "U",
+        "guide_5prime_AU_favorable": true,
+        "guide_seed_7mer_2to8": "CAUUGUA",
+        "target_seed_7mer_dna": "TACAATG",
+        "paralog_matrix": {
+          "ACTB": {
+            "fwd_min_mm_21nt": 2,
+            "fwd_best_pos_21nt": 342,
+            "fwd_min_mm_19nt": 2,
+            "fwd_best_pos_19nt": 344,
+            "fwd_longest_contiguous": 11,
+            "fwd_exact_7mer_seed_hits": 1,
+            "fwd_seed_positions": [
+              355
+            ],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTG1": {
+            "fwd_min_mm_21nt": 3,
+            "fwd_best_pos_21nt": 330,
+            "fwd_min_mm_19nt": 3,
+            "fwd_best_pos_19nt": 332,
+            "fwd_longest_contiguous": 8,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 8,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTG2": {
+            "fwd_min_mm_21nt": 1,
+            "fwd_best_pos_21nt": 341,
+            "fwd_min_mm_19nt": 1,
+            "fwd_best_pos_19nt": 343,
+            "fwd_longest_contiguous": 11,
+            "fwd_exact_7mer_seed_hits": 1,
+            "fwd_seed_positions": [
+              354
+            ],
+            "rev_min_mm_21nt": 8,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTC1": {
+            "fwd_min_mm_21nt": 2,
+            "fwd_best_pos_21nt": 330,
+            "fwd_min_mm_19nt": 2,
+            "fwd_best_pos_19nt": 332,
+            "fwd_longest_contiguous": 11,
+            "fwd_exact_7mer_seed_hits": 1,
+            "fwd_seed_positions": [
+              343
+            ],
+            "rev_min_mm_21nt": 10,
+            "rev_exact_7mer_seed_hits": 1
+          },
+          "ACTA1": {
+            "fwd_min_mm_21nt": 3,
+            "fwd_best_pos_21nt": 367,
+            "fwd_min_mm_19nt": 3,
+            "fwd_best_pos_19nt": 369,
+            "fwd_longest_contiguous": 8,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          }
+        },
+        "blast_human_refseq_rna": {
+          "on_target_ACTA2_hits_count": 10,
+          "on_target_ACTA2_hits": [
+            {
+              "accession": "NM_001406462",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 4, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001613",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 2, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406463",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 5, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406471",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 11, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001141945",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406468",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 9, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406464",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 6, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406469",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 10, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406467",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 8, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001320855",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            }
+          ],
+          "total_distinct_offtarget_genes_in_blast": 18,
+          "offtarget_genes_with_exact_7mer_seed": 10,
+          "high_risk_or_paralog_offtargets": [
+            {
+              "accession": "NM_001615",
+              "gene": "ACTG2",
+              "hit_def": "Homo sapiens actin gamma 2, smooth muscle (ACTG2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 20,
+              "gaps": 0,
+              "effective_mm_over_21": 1,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.213126
+            },
+            {
+              "accession": "NM_001101",
+              "gene": "ACTB",
+              "hit_def": "Homo sapiens actin beta (ACTB), mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NR_027480",
+              "gene": "POTEG",
+              "hit_def": "Homo sapiens POTE ankyrin domain family member G (POTEG), transcript variant 2, non-coding RNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_001145442",
+              "gene": "POTEM",
+              "hit_def": "Homo sapiens POTE ankyrin domain family member M (POTEM), mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_001406483",
+              "gene": "ACTC1",
+              "hit_def": "Homo sapiens actin alpha cardiac muscle 1 (ACTC1), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NR_033885",
+              "gene": "POTEKP",
+              "hit_def": "Homo sapiens POTE ankyrin domain family member K, pseudogene (POTEKP), non-coding RNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XM_054334139",
+              "gene": "SLAMF6",
+              "hit_def": "PREDICTED: Homo sapiens SLAM family member 6 (SLAMF6), transcript variant X1, mRNA",
+              "align_len": 19,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "3-21",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XR_007070915",
+              "gene": "LOC107985236",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC107985236 (LOC107985236), transcript variant X5, ncRNA",
+              "align_len": 19,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "3-21",
+              "seed_7mer_exact": false,
+              "evalue": 31.6307
+            },
+            {
+              "accession": "XM_006718254",
+              "gene": "TRIM44",
+              "hit_def": "PREDICTED: Homo sapiens TRIM family member 44 (TRIM44), transcript variant X1, mRNA",
+              "align_len": 19,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "3-21",
+              "seed_7mer_exact": false,
+              "evalue": 31.6307
+            },
+            {
+              "accession": "XM_017013234",
+              "gene": "U",
+              "hit_def": "PREDICTED: Homo sapiens poly(U) binding splicing factor 60 (PUF60), transcript variant X1, mRNA",
+              "align_len": 17,
+              "identities": 16,
+              "gaps": 0,
+              "effective_mm_over_21": 5,
+              "query_span": "4-20",
+              "seed_7mer_exact": false,
+              "evalue": 31.6307
+            },
+            {
+              "accession": "XR_939169",
+              "gene": "LOC105377404",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC105377404 (LOC105377404), ncRNA",
+              "align_len": 15,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "7-21",
+              "seed_7mer_exact": true,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "XM_017022004",
+              "gene": "CERS3",
+              "hit_def": "PREDICTED: Homo sapiens ceramide synthase 3 (CERS3), transcript variant X4, mRNA",
+              "align_len": 15,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "3-17",
+              "seed_7mer_exact": false,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "XM_054334083",
+              "gene": "ERMAP",
+              "hit_def": "PREDICTED: Homo sapiens erythroblast membrane associated protein (Scianna blood group) (ERMAP), transcript variant X1, mRNA",
+              "align_len": 14,
+              "identities": 14,
+              "gaps": 0,
+              "effective_mm_over_21": 7,
+              "query_span": "7-20",
+              "seed_7mer_exact": true,
+              "evalue": 31.6307
+            },
+            {
+              "accession": "XM_006714600",
+              "gene": "FAM174A",
+              "hit_def": "PREDICTED: Homo sapiens family with sequence similarity 174 member A (FAM174A), transcript variant X1, mRNA >gi|2462602352|ref|XM_054352511.1| PREDICTED: Homo sapiens family with sequence similarity 174 member A (FAM174A), transcript variant X1, mRNA",
+              "align_len": 14,
+              "identities": 14,
+              "gaps": 0,
+              "effective_mm_over_21": 7,
+              "query_span": "8-21",
+              "seed_7mer_exact": true,
+              "evalue": 31.6307
+            },
+            {
+              "accession": "XR_007079159",
+              "gene": "LOC124901966",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC124901966 (LOC124901966), transcript variant X3, ncRNA",
+              "align_len": 14,
+              "identities": 14,
+              "gaps": 0,
+              "effective_mm_over_21": 7,
+              "query_span": "7-20",
+              "seed_7mer_exact": true,
+              "evalue": 31.6307
+            }
+          ],
+          "top_10_offtargets": [
+            {
+              "accession": "NM_001615",
+              "gene": "ACTG2",
+              "hit_def": "Homo sapiens actin gamma 2, smooth muscle (ACTG2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 20,
+              "gaps": 0,
+              "effective_mm_over_21": 1,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.213126
+            },
+            {
+              "accession": "NM_001101",
+              "gene": "ACTB",
+              "hit_def": "Homo sapiens actin beta (ACTB), mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NR_027480",
+              "gene": "POTEG",
+              "hit_def": "Homo sapiens POTE ankyrin domain family member G (POTEG), transcript variant 2, non-coding RNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_001145442",
+              "gene": "POTEM",
+              "hit_def": "Homo sapiens POTE ankyrin domain family member M (POTEM), mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_001406483",
+              "gene": "ACTC1",
+              "hit_def": "Homo sapiens actin alpha cardiac muscle 1 (ACTC1), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NR_033885",
+              "gene": "POTEKP",
+              "hit_def": "Homo sapiens POTE ankyrin domain family member K, pseudogene (POTEKP), non-coding RNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XM_054334139",
+              "gene": "SLAMF6",
+              "hit_def": "PREDICTED: Homo sapiens SLAM family member 6 (SLAMF6), transcript variant X1, mRNA",
+              "align_len": 19,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "3-21",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XR_007070915",
+              "gene": "LOC107985236",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC107985236 (LOC107985236), transcript variant X5, ncRNA",
+              "align_len": 19,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "3-21",
+              "seed_7mer_exact": false,
+              "evalue": 31.6307
+            },
+            {
+              "accession": "XM_006718254",
+              "gene": "TRIM44",
+              "hit_def": "PREDICTED: Homo sapiens TRIM family member 44 (TRIM44), transcript variant X1, mRNA",
+              "align_len": 19,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "3-21",
+              "seed_7mer_exact": false,
+              "evalue": 31.6307
+            },
+            {
+              "accession": "XM_017013234",
+              "gene": "U",
+              "hit_def": "PREDICTED: Homo sapiens poly(U) binding splicing factor 60 (PUF60), transcript variant X1, mRNA",
+              "align_len": 17,
+              "identities": 16,
+              "gaps": 0,
+              "effective_mm_over_21": 5,
+              "query_span": "4-20",
+              "seed_7mer_exact": false,
+              "evalue": 31.6307
+            }
+          ]
+        },
+        "recommended_order": 5
+      },
+      {
+        "Rank": 2,
+        "qid": "Cand_2_pos944",
+        "Pos_NM_001613_4": 944,
+        "pos_convention_detected": "0-based",
+        "exact_hits_1based_NM_001613_4": [
+          945
+        ],
+        "exact_hits_0based_NM_001613_4": [
+          944
+        ],
+        "inside_ACTA2_CDS": true,
+        "Score_Reynolds": 10,
+        "GC_pct_csv": 42.9,
+        "GC_pct_computed": 42.86,
+        "Sense_5to3_RNA": "GGACCUCUAUGCUAACAAUGU",
+        "Guide_Antisense_5to3_RNA": "ACAUUGUUAGCAUAGAGGUCC",
+        "guide_is_exact_rc": true,
+        "duplex_19_plus_2": {
+          "sense_19_core_5to3_RNA": "ACCUCUAUGCUAACAAUGU",
+          "guide_19_core_5to3_RNA": "ACAUUGUUAGCAUAGAGGU",
+          "sense_19_plus_dTdT": "ACCUCUAUGCUAACAAUGUdTdT",
+          "guide_19_plus_dTdT": "ACAUUGUUAGCAUAGAGGUdTdT",
+          "sense_19_plus_UU": "ACCUCUAUGCUAACAAUGUUU",
+          "guide_19_plus_UU": "ACAUUGUUAGCAUAGAGGUUU"
+        },
+        "guide_5prime_nt": "A",
+        "guide_5prime_AU_favorable": true,
+        "guide_seed_7mer_2to8": "CAUUGUU",
+        "target_seed_7mer_dna": "AACAATG",
+        "paralog_matrix": {
+          "ACTB": {
+            "fwd_min_mm_21nt": 6,
+            "fwd_best_pos_21nt": 957,
+            "fwd_min_mm_19nt": 5,
+            "fwd_best_pos_19nt": 959,
+            "fwd_longest_contiguous": 7,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 1
+          },
+          "ACTG1": {
+            "fwd_min_mm_21nt": 6,
+            "fwd_best_pos_21nt": 945,
+            "fwd_min_mm_19nt": 5,
+            "fwd_best_pos_19nt": 947,
+            "fwd_longest_contiguous": 6,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTG2": {
+            "fwd_min_mm_21nt": 3,
+            "fwd_best_pos_21nt": 956,
+            "fwd_min_mm_19nt": 3,
+            "fwd_best_pos_19nt": 958,
+            "fwd_longest_contiguous": 9,
+            "fwd_exact_7mer_seed_hits": 1,
+            "fwd_seed_positions": [
+              969
+            ],
+            "rev_min_mm_21nt": 8,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTC1": {
+            "fwd_min_mm_21nt": 2,
+            "fwd_best_pos_21nt": 945,
+            "fwd_min_mm_19nt": 2,
+            "fwd_best_pos_19nt": 947,
+            "fwd_longest_contiguous": 8,
+            "fwd_exact_7mer_seed_hits": 1,
+            "fwd_seed_positions": [
+              958
+            ],
+            "rev_min_mm_21nt": 7,
+            "rev_exact_7mer_seed_hits": 1
+          },
+          "ACTA1": {
+            "fwd_min_mm_21nt": 3,
+            "fwd_best_pos_21nt": 982,
+            "fwd_min_mm_19nt": 3,
+            "fwd_best_pos_19nt": 984,
+            "fwd_longest_contiguous": 7,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 8,
+            "rev_exact_7mer_seed_hits": 0
+          }
+        },
+        "blast_human_refseq_rna": {
+          "on_target_ACTA2_hits_count": 11,
+          "on_target_ACTA2_hits": [
+            {
+              "accession": "NM_001406462",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 4, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001613",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 2, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406463",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 5, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406471",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 11, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001141945",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406468",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 9, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406464",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 6, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406469",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 10, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406467",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 8, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406466",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 7, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001320855",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            }
+          ],
+          "total_distinct_offtarget_genes_in_blast": 13,
+          "offtarget_genes_with_exact_7mer_seed": 7,
+          "high_risk_or_paralog_offtargets": [
+            {
+              "accession": "NM_001406483",
+              "gene": "ACTC1",
+              "hit_def": "Homo sapiens actin alpha cardiac muscle 1 (ACTC1), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_153613",
+              "gene": "LPCAT4",
+              "hit_def": "Homo sapiens lysophosphatidylcholine acyltransferase 4 (LPCAT4), mRNA",
+              "align_len": 18,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "4-21",
+              "seed_7mer_exact": true,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "NM_001166058",
+              "gene": "RXFP2",
+              "hit_def": "Homo sapiens relaxin family peptide receptor 2 (RXFP2), transcript variant 2, mRNA",
+              "align_len": 19,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "1-19",
+              "seed_7mer_exact": false,
+              "evalue": 31.6307
+            },
+            {
+              "accession": "XM_054316646",
+              "gene": "PRKCA",
+              "hit_def": "PREDICTED: Homo sapiens protein kinase C alpha (PRKCA), transcript variant X10, mRNA",
+              "align_len": 16,
+              "identities": 16,
+              "gaps": 0,
+              "effective_mm_over_21": 5,
+              "query_span": "5-20",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XM_054337597",
+              "gene": "ENAH",
+              "hit_def": "PREDICTED: Homo sapiens ENAH actin regulator (ENAH), transcript variant X10, mRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "6-21",
+              "seed_7mer_exact": true,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054358166",
+              "gene": "KCND2",
+              "hit_def": "PREDICTED: Homo sapiens potassium voltage-gated channel subfamily D member 2 (KCND2), transcript variant X2, mRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "5-20",
+              "seed_7mer_exact": true,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XR_007079833",
+              "gene": "LOC112268038",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC112268038 (LOC112268038), transcript variant X4, ncRNA",
+              "align_len": 15,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "4-18",
+              "seed_7mer_exact": false,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "XM_047445757",
+              "gene": "WIPF1",
+              "hit_def": "PREDICTED: Homo sapiens WAS/WASL interacting protein family member 1 (WIPF1), transcript variant X9, mRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "1-16",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XR_940224",
+              "gene": "LOC102724389",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC102724389 (LOC102724389), ncRNA >gi|2217504620|ref|XR_007072174.1| PREDICTED: Homo sapiens uncharacterized LOC102724389 (LOC102724389), ncRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "3-18",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054340687",
+              "gene": "FBXO41",
+              "hit_def": "PREDICTED: Homo sapiens F-box protein 41 (FBXO41), transcript variant X6, mRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "1-16",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054350411",
+              "gene": "TBC1D19",
+              "hit_def": "PREDICTED: Homo sapiens TBC1 domain family member 19 (TBC1D19), transcript variant X17, mRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "3-18",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "NR_157068",
+              "gene": "CCNH",
+              "hit_def": "Homo sapiens cyclin H (CCNH), transcript variant 6, non-coding RNA",
+              "align_len": 14,
+              "identities": 14,
+              "gaps": 0,
+              "effective_mm_over_21": 7,
+              "query_span": "8-21",
+              "seed_7mer_exact": true,
+              "evalue": 31.6307
+            },
+            {
+              "accession": "NM_001029839",
+              "gene": "TCAIM",
+              "hit_def": "Homo sapiens T cell activation inhibitor, mitochondrial (TCAIM), transcript variant 2, mRNA; nuclear gene for mitochondrial product",
+              "align_len": 14,
+              "identities": 14,
+              "gaps": 0,
+              "effective_mm_over_21": 7,
+              "query_span": "8-21",
+              "seed_7mer_exact": true,
+              "evalue": 31.6307
+            }
+          ],
+          "top_10_offtargets": [
+            {
+              "accession": "NM_001406483",
+              "gene": "ACTC1",
+              "hit_def": "Homo sapiens actin alpha cardiac muscle 1 (ACTC1), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_153613",
+              "gene": "LPCAT4",
+              "hit_def": "Homo sapiens lysophosphatidylcholine acyltransferase 4 (LPCAT4), mRNA",
+              "align_len": 18,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "4-21",
+              "seed_7mer_exact": true,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "NM_001166058",
+              "gene": "RXFP2",
+              "hit_def": "Homo sapiens relaxin family peptide receptor 2 (RXFP2), transcript variant 2, mRNA",
+              "align_len": 19,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "1-19",
+              "seed_7mer_exact": false,
+              "evalue": 31.6307
+            },
+            {
+              "accession": "XM_054316646",
+              "gene": "PRKCA",
+              "hit_def": "PREDICTED: Homo sapiens protein kinase C alpha (PRKCA), transcript variant X10, mRNA",
+              "align_len": 16,
+              "identities": 16,
+              "gaps": 0,
+              "effective_mm_over_21": 5,
+              "query_span": "5-20",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XM_054337597",
+              "gene": "ENAH",
+              "hit_def": "PREDICTED: Homo sapiens ENAH actin regulator (ENAH), transcript variant X10, mRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "6-21",
+              "seed_7mer_exact": true,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054358166",
+              "gene": "KCND2",
+              "hit_def": "PREDICTED: Homo sapiens potassium voltage-gated channel subfamily D member 2 (KCND2), transcript variant X2, mRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "5-20",
+              "seed_7mer_exact": true,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XR_007079833",
+              "gene": "LOC112268038",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC112268038 (LOC112268038), transcript variant X4, ncRNA",
+              "align_len": 15,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "4-18",
+              "seed_7mer_exact": false,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "XM_047445757",
+              "gene": "WIPF1",
+              "hit_def": "PREDICTED: Homo sapiens WAS/WASL interacting protein family member 1 (WIPF1), transcript variant X9, mRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "1-16",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XR_940224",
+              "gene": "LOC102724389",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC102724389 (LOC102724389), ncRNA >gi|2217504620|ref|XR_007072174.1| PREDICTED: Homo sapiens uncharacterized LOC102724389 (LOC102724389), ncRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "3-18",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054340687",
+              "gene": "FBXO41",
+              "hit_def": "PREDICTED: Homo sapiens F-box protein 41 (FBXO41), transcript variant X6, mRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "1-16",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            }
+          ]
+        },
+        "recommended_order": 3
+      },
+      {
+        "Rank": 3,
+        "qid": "Cand_3_pos1042",
+        "Pos_NM_001613_4": 1042,
+        "pos_convention_detected": "0-based",
+        "exact_hits_1based_NM_001613_4": [
+          1043
+        ],
+        "exact_hits_0based_NM_001613_4": [
+          1042
+        ],
+        "inside_ACTA2_CDS": true,
+        "Score_Reynolds": 10,
+        "GC_pct_csv": 38.1,
+        "GC_pct_computed": 38.1,
+        "Sense_5to3_RNA": "CCAUGAAGAUCAAGAUCAUUG",
+        "Guide_Antisense_5to3_RNA": "CAAUGAUCUUGAUCUUCAUGG",
+        "guide_is_exact_rc": true,
+        "duplex_19_plus_2": {
+          "sense_19_core_5to3_RNA": "AUGAAGAUCAAGAUCAUUG",
+          "guide_19_core_5to3_RNA": "CAAUGAUCUUGAUCUUCAU",
+          "sense_19_plus_dTdT": "AUGAAGAUCAAGAUCAUUGdTdT",
+          "guide_19_plus_dTdT": "CAAUGAUCUUGAUCUUCAUdTdT",
+          "sense_19_plus_UU": "AUGAAGAUCAAGAUCAUUGUU",
+          "guide_19_plus_UU": "CAAUGAUCUUGAUCUUCAUUU"
+        },
+        "guide_5prime_nt": "C",
+        "guide_5prime_AU_favorable": false,
+        "guide_seed_7mer_2to8": "AAUGAUC",
+        "target_seed_7mer_dna": "GATCATT",
+        "paralog_matrix": {
+          "ACTB": {
+            "fwd_min_mm_21nt": 1,
+            "fwd_best_pos_21nt": 1055,
+            "fwd_min_mm_19nt": 0,
+            "fwd_best_pos_19nt": 1057,
+            "fwd_longest_contiguous": 19,
+            "fwd_exact_7mer_seed_hits": 1,
+            "fwd_seed_positions": [
+              1068
+            ],
+            "rev_min_mm_21nt": 7,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTG1": {
+            "fwd_min_mm_21nt": 1,
+            "fwd_best_pos_21nt": 1043,
+            "fwd_min_mm_19nt": 1,
+            "fwd_best_pos_19nt": 1045,
+            "fwd_longest_contiguous": 19,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTG2": {
+            "fwd_min_mm_21nt": 1,
+            "fwd_best_pos_21nt": 1054,
+            "fwd_min_mm_19nt": 1,
+            "fwd_best_pos_19nt": 1056,
+            "fwd_longest_contiguous": 16,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTC1": {
+            "fwd_min_mm_21nt": 2,
+            "fwd_best_pos_21nt": 1043,
+            "fwd_min_mm_19nt": 2,
+            "fwd_best_pos_19nt": 1045,
+            "fwd_longest_contiguous": 10,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 8,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTA1": {
+            "fwd_min_mm_21nt": 1,
+            "fwd_best_pos_21nt": 1080,
+            "fwd_min_mm_19nt": 1,
+            "fwd_best_pos_19nt": 1082,
+            "fwd_longest_contiguous": 19,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          }
+        },
+        "blast_human_refseq_rna": {
+          "on_target_ACTA2_hits_count": 11,
+          "on_target_ACTA2_hits": [
+            {
+              "accession": "NM_001406462",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 4, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001613",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 2, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406463",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 5, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406471",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 11, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001141945",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406468",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 9, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406464",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 6, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406469",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 10, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406467",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 8, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406466",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 7, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001320855",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            }
+          ],
+          "total_distinct_offtarget_genes_in_blast": 17,
+          "offtarget_genes_with_exact_7mer_seed": 7,
+          "high_risk_or_paralog_offtargets": [
+            {
+              "accession": "NM_001615",
+              "gene": "ACTG2",
+              "hit_def": "Homo sapiens actin gamma 2, smooth muscle (ACTG2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 20,
+              "gaps": 0,
+              "effective_mm_over_21": 1,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 0.213126
+            },
+            {
+              "accession": "NR_033926",
+              "gene": "ACTG1P20",
+              "hit_def": "Homo sapiens actin gamma 1 pseudogene 20 (ACTG1P20), non-coding RNA",
+              "align_len": 21,
+              "identities": 20,
+              "gaps": 0,
+              "effective_mm_over_21": 1,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 0.213126
+            },
+            {
+              "accession": "NM_001101",
+              "gene": "ACTB",
+              "hit_def": "Homo sapiens actin beta (ACTB), mRNA",
+              "align_len": 19,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "3-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.0610616
+            },
+            {
+              "accession": "NR_004845",
+              "gene": "LOC644936",
+              "hit_def": "Homo sapiens actin beta pseudogene (LOC644936), non-coding RNA",
+              "align_len": 19,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "3-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.0610616
+            },
+            {
+              "accession": "NM_001199954",
+              "gene": "ACTG1",
+              "hit_def": "Homo sapiens actin gamma 1 (ACTG1), transcript variant 1, mRNA",
+              "align_len": 19,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-19",
+              "seed_7mer_exact": false,
+              "evalue": 0.0610616
+            },
+            {
+              "accession": "NM_001100",
+              "gene": "ACTA1",
+              "hit_def": "Homo sapiens actin alpha 1, skeletal muscle (ACTA1), mRNA",
+              "align_len": 19,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-19",
+              "seed_7mer_exact": false,
+              "evalue": 0.0610616
+            },
+            {
+              "accession": "NR_036446",
+              "gene": "ACTG1P17",
+              "hit_def": "Homo sapiens actin gamma 1 pseudogene 17 (ACTG1P17), non-coding RNA",
+              "align_len": 19,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-19",
+              "seed_7mer_exact": false,
+              "evalue": 0.0610616
+            },
+            {
+              "accession": "NM_001406483",
+              "gene": "ACTC1",
+              "hit_def": "Homo sapiens actin alpha cardiac muscle 1 (ACTC1), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XM_047444420",
+              "gene": "POTEE",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member E (POTEE), transcript variant X3, mRNA",
+              "align_len": 19,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "3-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XM_054343474",
+              "gene": "POTEI",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member I (POTEI), transcript variant X3, mRNA",
+              "align_len": 19,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "3-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XM_017004742",
+              "gene": "POTEJ",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member J (POTEJ), transcript variant X2, mRNA >gi|2462576279|ref|XM_054343493.1| PREDICTED: Homo sapiens POTE ankyrin domain family member J (POTEJ), transcript variant X2, mRNA",
+              "align_len": 19,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "3-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XM_054343706",
+              "gene": "POTEF",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member F (POTEF), transcript variant X7, mRNA",
+              "align_len": 19,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "3-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NR_024438",
+              "gene": "ACTG1P4",
+              "hit_def": "Homo sapiens actin gamma 1 pseudogene 4 (ACTG1P4), non-coding RNA",
+              "align_len": 19,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-19",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_001017992",
+              "gene": "ACTBL2",
+              "hit_def": "Homo sapiens actin beta like 2 (ACTBL2), mRNA",
+              "align_len": 19,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-19",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XR_007058804",
+              "gene": "LINC03134",
+              "hit_def": "PREDICTED: Homo sapiens long independently transcribed non-coding RNA 3134 (LINC03134), transcript variant X1, ncRNA",
+              "align_len": 18,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "3-20",
+              "seed_7mer_exact": true,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "NM_006465",
+              "gene": "ARID3B",
+              "hit_def": "Homo sapiens AT-rich interaction domain 3B (ARID3B), transcript variant 2, mRNA",
+              "align_len": 18,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "1-18",
+              "seed_7mer_exact": false,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "XR_007063850",
+              "gene": "LOC107984574",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC107984574 (LOC107984574), ncRNA",
+              "align_len": 18,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "3-20",
+              "seed_7mer_exact": false,
+              "evalue": 9.06235
+            }
+          ],
+          "top_10_offtargets": [
+            {
+              "accession": "NM_001615",
+              "gene": "ACTG2",
+              "hit_def": "Homo sapiens actin gamma 2, smooth muscle (ACTG2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 20,
+              "gaps": 0,
+              "effective_mm_over_21": 1,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 0.213126
+            },
+            {
+              "accession": "NR_033926",
+              "gene": "ACTG1P20",
+              "hit_def": "Homo sapiens actin gamma 1 pseudogene 20 (ACTG1P20), non-coding RNA",
+              "align_len": 21,
+              "identities": 20,
+              "gaps": 0,
+              "effective_mm_over_21": 1,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 0.213126
+            },
+            {
+              "accession": "NM_001101",
+              "gene": "ACTB",
+              "hit_def": "Homo sapiens actin beta (ACTB), mRNA",
+              "align_len": 19,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "3-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.0610616
+            },
+            {
+              "accession": "NR_004845",
+              "gene": "LOC644936",
+              "hit_def": "Homo sapiens actin beta pseudogene (LOC644936), non-coding RNA",
+              "align_len": 19,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "3-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.0610616
+            },
+            {
+              "accession": "NM_001199954",
+              "gene": "ACTG1",
+              "hit_def": "Homo sapiens actin gamma 1 (ACTG1), transcript variant 1, mRNA",
+              "align_len": 19,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-19",
+              "seed_7mer_exact": false,
+              "evalue": 0.0610616
+            },
+            {
+              "accession": "NM_001100",
+              "gene": "ACTA1",
+              "hit_def": "Homo sapiens actin alpha 1, skeletal muscle (ACTA1), mRNA",
+              "align_len": 19,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-19",
+              "seed_7mer_exact": false,
+              "evalue": 0.0610616
+            },
+            {
+              "accession": "NR_036446",
+              "gene": "ACTG1P17",
+              "hit_def": "Homo sapiens actin gamma 1 pseudogene 17 (ACTG1P17), non-coding RNA",
+              "align_len": 19,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-19",
+              "seed_7mer_exact": false,
+              "evalue": 0.0610616
+            },
+            {
+              "accession": "NM_001406483",
+              "gene": "ACTC1",
+              "hit_def": "Homo sapiens actin alpha cardiac muscle 1 (ACTC1), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XM_047444420",
+              "gene": "POTEE",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member E (POTEE), transcript variant X3, mRNA",
+              "align_len": 19,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "3-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "XM_054343474",
+              "gene": "POTEI",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member I (POTEI), transcript variant X3, mRNA",
+              "align_len": 19,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "3-21",
+              "seed_7mer_exact": true,
+              "evalue": 2.59641
+            }
+          ]
+        },
+        "recommended_order": 4
+      },
+      {
+        "Rank": 4,
+        "qid": "Cand_4_pos272",
+        "Pos_NM_001613_4": 272,
+        "pos_convention_detected": "0-based",
+        "exact_hits_1based_NM_001613_4": [
+          273
+        ],
+        "exact_hits_0based_NM_001613_4": [
+          272
+        ],
+        "inside_ACTA2_CDS": true,
+        "Score_Reynolds": 9,
+        "GC_pct_csv": 47.6,
+        "GC_pct_computed": 47.62,
+        "Sense_5to3_RNA": "GAAGUACCCGAUAGAACAUGG",
+        "Guide_Antisense_5to3_RNA": "CCAUGUUCUAUCGGGUACUUC",
+        "guide_is_exact_rc": true,
+        "duplex_19_plus_2": {
+          "sense_19_core_5to3_RNA": "AGUACCCGAUAGAACAUGG",
+          "guide_19_core_5to3_RNA": "CCAUGUUCUAUCGGGUACU",
+          "sense_19_plus_dTdT": "AGUACCCGAUAGAACAUGGdTdT",
+          "guide_19_plus_dTdT": "CCAUGUUCUAUCGGGUACUdTdT",
+          "sense_19_plus_UU": "AGUACCCGAUAGAACAUGGUU",
+          "guide_19_plus_UU": "CCAUGUUCUAUCGGGUACUUU"
+        },
+        "guide_5prime_nt": "C",
+        "guide_5prime_AU_favorable": false,
+        "guide_seed_7mer_2to8": "CAUGUUC",
+        "target_seed_7mer_dna": "GAACATG",
+        "paralog_matrix": {
+          "ACTB": {
+            "fwd_min_mm_21nt": 4,
+            "fwd_best_pos_21nt": 285,
+            "fwd_min_mm_19nt": 4,
+            "fwd_best_pos_19nt": 287,
+            "fwd_longest_contiguous": 9,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTG1": {
+            "fwd_min_mm_21nt": 3,
+            "fwd_best_pos_21nt": 273,
+            "fwd_min_mm_19nt": 3,
+            "fwd_best_pos_19nt": 275,
+            "fwd_longest_contiguous": 9,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTG2": {
+            "fwd_min_mm_21nt": 5,
+            "fwd_best_pos_21nt": 284,
+            "fwd_min_mm_19nt": 4,
+            "fwd_best_pos_19nt": 286,
+            "fwd_longest_contiguous": 7,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTC1": {
+            "fwd_min_mm_21nt": 4,
+            "fwd_best_pos_21nt": 273,
+            "fwd_min_mm_19nt": 4,
+            "fwd_best_pos_19nt": 275,
+            "fwd_longest_contiguous": 6,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTA1": {
+            "fwd_min_mm_21nt": 4,
+            "fwd_best_pos_21nt": 310,
+            "fwd_min_mm_19nt": 4,
+            "fwd_best_pos_19nt": 312,
+            "fwd_longest_contiguous": 9,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          }
+        },
+        "blast_human_refseq_rna": {
+          "on_target_ACTA2_hits_count": 8,
+          "on_target_ACTA2_hits": [
+            {
+              "accession": "NM_001406462",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 4, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001613",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 2, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406463",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 5, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406471",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 11, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001141945",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406464",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 6, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406466",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 7, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001320855",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            }
+          ],
+          "total_distinct_offtarget_genes_in_blast": 17,
+          "offtarget_genes_with_exact_7mer_seed": 2,
+          "high_risk_or_paralog_offtargets": [
+            {
+              "accession": "XM_047444420",
+              "gene": "POTEE",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member E (POTEE), transcript variant X3, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_017004732",
+              "gene": "POTEI",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member I (POTEI), transcript variant X1, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054369383",
+              "gene": "SMCO4",
+              "hit_def": "PREDICTED: Homo sapiens single-pass membrane protein with coiled-coil domains 4 (SMCO4), transcript variant X2, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_017004742",
+              "gene": "POTEJ",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member J (POTEJ), transcript variant X2, mRNA >gi|2462576279|ref|XM_054343493.1| PREDICTED: Homo sapiens POTE ankyrin domain family member J (POTEJ), transcript variant X2, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054343706",
+              "gene": "POTEF",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member F (POTEF), transcript variant X7, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "NM_001199954",
+              "gene": "ACTG1",
+              "hit_def": "Homo sapiens actin gamma 1 (ACTG1), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054339695",
+              "gene": "RASAL2",
+              "hit_def": "PREDICTED: Homo sapiens RAS protein activator like 2 (RASAL2), transcript variant X10, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "NR_027247",
+              "gene": "LOC100130331",
+              "hit_def": "Homo sapiens POTE ankyrin domain family, member F pseudogene (LOC100130331), non-coding RNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "NR_033885",
+              "gene": "POTEKP",
+              "hit_def": "Homo sapiens POTE ankyrin domain family member K, pseudogene (POTEKP), non-coding RNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XR_007077805",
+              "gene": "LOC124900232",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC124900232 (LOC124900232), transcript variant X2, ncRNA",
+              "align_len": 20,
+              "identities": 18,
+              "gaps": 1,
+              "effective_mm_over_21": 4,
+              "query_span": "2-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "NM_001276368",
+              "gene": "C9orf153",
+              "hit_def": "Homo sapiens chromosome 9 open reading frame 153 (C9orf153), transcript variant 3, mRNA",
+              "align_len": 18,
+              "identities": 17,
+              "gaps": 0,
+              "effective_mm_over_21": 4,
+              "query_span": "2-19",
+              "seed_7mer_exact": false,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "NM_006927",
+              "gene": "ST3GAL2",
+              "hit_def": "Homo sapiens ST3 beta-galactoside alpha-2,3-sialyltransferase 2 (ST3GAL2), mRNA",
+              "align_len": 16,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "6-21",
+              "seed_7mer_exact": true,
+              "evalue": 110.402
+            }
+          ],
+          "top_10_offtargets": [
+            {
+              "accession": "XM_047444420",
+              "gene": "POTEE",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member E (POTEE), transcript variant X3, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_017004732",
+              "gene": "POTEI",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member I (POTEI), transcript variant X1, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054369383",
+              "gene": "SMCO4",
+              "hit_def": "PREDICTED: Homo sapiens single-pass membrane protein with coiled-coil domains 4 (SMCO4), transcript variant X2, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_017004742",
+              "gene": "POTEJ",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member J (POTEJ), transcript variant X2, mRNA >gi|2462576279|ref|XM_054343493.1| PREDICTED: Homo sapiens POTE ankyrin domain family member J (POTEJ), transcript variant X2, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054343706",
+              "gene": "POTEF",
+              "hit_def": "PREDICTED: Homo sapiens POTE ankyrin domain family member F (POTEF), transcript variant X7, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "NM_001199954",
+              "gene": "ACTG1",
+              "hit_def": "Homo sapiens actin gamma 1 (ACTG1), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XM_054339695",
+              "gene": "RASAL2",
+              "hit_def": "PREDICTED: Homo sapiens RAS protein activator like 2 (RASAL2), transcript variant X10, mRNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "NR_027247",
+              "gene": "LOC100130331",
+              "hit_def": "Homo sapiens POTE ankyrin domain family, member F pseudogene (LOC100130331), non-coding RNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "NR_033885",
+              "gene": "POTEKP",
+              "hit_def": "Homo sapiens POTE ankyrin domain family member K, pseudogene (POTEKP), non-coding RNA",
+              "align_len": 21,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            },
+            {
+              "accession": "XR_007077805",
+              "gene": "LOC124900232",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC124900232 (LOC124900232), transcript variant X2, ncRNA",
+              "align_len": 20,
+              "identities": 18,
+              "gaps": 1,
+              "effective_mm_over_21": 4,
+              "query_span": "2-21",
+              "seed_7mer_exact": false,
+              "evalue": 110.402
+            }
+          ]
+        },
+        "recommended_order": 1
+      },
+      {
+        "Rank": 5,
+        "qid": "Cand_5_pos452",
+        "Pos_NM_001613_4": 452,
+        "pos_convention_detected": "0-based",
+        "exact_hits_1based_NM_001613_4": [
+          453
+        ],
+        "exact_hits_0based_NM_001613_4": [
+          452
+        ],
+        "inside_ACTA2_CDS": true,
+        "Score_Reynolds": 9,
+        "GC_pct_csv": 47.6,
+        "GC_pct_computed": 47.62,
+        "Sense_5to3_RNA": "CAAUGUCCCAGCCAUGUAUGU",
+        "Guide_Antisense_5to3_RNA": "ACAUACAUGGCUGGGACAUUG",
+        "guide_is_exact_rc": true,
+        "duplex_19_plus_2": {
+          "sense_19_core_5to3_RNA": "AUGUCCCAGCCAUGUAUGU",
+          "guide_19_core_5to3_RNA": "ACAUACAUGGCUGGGACAU",
+          "sense_19_plus_dTdT": "AUGUCCCAGCCAUGUAUGUdTdT",
+          "guide_19_plus_dTdT": "ACAUACAUGGCUGGGACAUdTdT",
+          "sense_19_plus_UU": "AUGUCCCAGCCAUGUAUGUUU",
+          "guide_19_plus_UU": "ACAUACAUGGCUGGGACAUUU"
+        },
+        "guide_5prime_nt": "A",
+        "guide_5prime_AU_favorable": true,
+        "guide_seed_7mer_2to8": "CAUACAU",
+        "target_seed_7mer_dna": "ATGTATG",
+        "paralog_matrix": {
+          "ACTB": {
+            "fwd_min_mm_21nt": 4,
+            "fwd_best_pos_21nt": 465,
+            "fwd_min_mm_19nt": 4,
+            "fwd_best_pos_19nt": 467,
+            "fwd_longest_contiguous": 12,
+            "fwd_exact_7mer_seed_hits": 1,
+            "fwd_seed_positions": [
+              1708
+            ],
+            "rev_min_mm_21nt": 8,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTG1": {
+            "fwd_min_mm_21nt": 5,
+            "fwd_best_pos_21nt": 453,
+            "fwd_min_mm_19nt": 5,
+            "fwd_best_pos_19nt": 455,
+            "fwd_longest_contiguous": 8,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 8,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTG2": {
+            "fwd_min_mm_21nt": 2,
+            "fwd_best_pos_21nt": 464,
+            "fwd_min_mm_19nt": 2,
+            "fwd_best_pos_19nt": 466,
+            "fwd_longest_contiguous": 9,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTC1": {
+            "fwd_min_mm_21nt": 2,
+            "fwd_best_pos_21nt": 453,
+            "fwd_min_mm_19nt": 2,
+            "fwd_best_pos_19nt": 455,
+            "fwd_longest_contiguous": 9,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 9,
+            "rev_exact_7mer_seed_hits": 0
+          },
+          "ACTA1": {
+            "fwd_min_mm_21nt": 4,
+            "fwd_best_pos_21nt": 490,
+            "fwd_min_mm_19nt": 4,
+            "fwd_best_pos_19nt": 492,
+            "fwd_longest_contiguous": 8,
+            "fwd_exact_7mer_seed_hits": 0,
+            "fwd_seed_positions": [],
+            "rev_min_mm_21nt": 10,
+            "rev_exact_7mer_seed_hits": 1
+          }
+        },
+        "blast_human_refseq_rna": {
+          "on_target_ACTA2_hits_count": 11,
+          "on_target_ACTA2_hits": [
+            {
+              "accession": "NM_001406462",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 4, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001613",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 2, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406463",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 5, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406471",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 11, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001141945",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406468",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 9, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406464",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 6, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406469",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 10, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406467",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 8, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001406466",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 7, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            },
+            {
+              "accession": "NM_001320855",
+              "gene": "ACTA2",
+              "hit_def": "Homo sapiens actin alpha 2, smooth muscle (ACTA2), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 21,
+              "gaps": 0,
+              "effective_mm_over_21": 0,
+              "query_span": "1-21",
+              "seed_7mer_exact": true,
+              "evalue": 0.00501224
+            }
+          ],
+          "total_distinct_offtarget_genes_in_blast": 6,
+          "offtarget_genes_with_exact_7mer_seed": 1,
+          "high_risk_or_paralog_offtargets": [
+            {
+              "accession": "NM_001615",
+              "gene": "ACTG2",
+              "hit_def": "Homo sapiens actin gamma 2, smooth muscle (ACTG2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_001406483",
+              "gene": "ACTC1",
+              "hit_def": "Homo sapiens actin alpha cardiac muscle 1 (ACTC1), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_001346432",
+              "gene": "LGR4",
+              "hit_def": "Homo sapiens leucine rich repeat containing G protein-coupled receptor 4 (LGR4), transcript variant 2, mRNA",
+              "align_len": 20,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-20",
+              "seed_7mer_exact": true,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "XR_001748081",
+              "gene": "LOC107984373",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC107984373 (LOC107984373), ncRNA",
+              "align_len": 20,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-20",
+              "seed_7mer_exact": false,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "XR_007086324",
+              "gene": "LOC124907769",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC124907769 (LOC124907769), ncRNA",
+              "align_len": 16,
+              "identities": 16,
+              "gaps": 0,
+              "effective_mm_over_21": 5,
+              "query_span": "1-16",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_175911",
+              "gene": "OR2L13",
+              "hit_def": "Homo sapiens olfactory receptor family 2 subfamily L member 13 (OR2L13), transcript variant 1, mRNA",
+              "align_len": 15,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "3-17",
+              "seed_7mer_exact": false,
+              "evalue": 9.06235
+            }
+          ],
+          "top_10_offtargets": [
+            {
+              "accession": "NM_001615",
+              "gene": "ACTG2",
+              "hit_def": "Homo sapiens actin gamma 2, smooth muscle (ACTG2), transcript variant 1, mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_001406483",
+              "gene": "ACTC1",
+              "hit_def": "Homo sapiens actin alpha cardiac muscle 1 (ACTC1), transcript variant 3, mRNA",
+              "align_len": 21,
+              "identities": 19,
+              "gaps": 0,
+              "effective_mm_over_21": 2,
+              "query_span": "1-21",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_001346432",
+              "gene": "LGR4",
+              "hit_def": "Homo sapiens leucine rich repeat containing G protein-coupled receptor 4 (LGR4), transcript variant 2, mRNA",
+              "align_len": 20,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-20",
+              "seed_7mer_exact": true,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "XR_001748081",
+              "gene": "LOC107984373",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC107984373 (LOC107984373), ncRNA",
+              "align_len": 20,
+              "identities": 18,
+              "gaps": 0,
+              "effective_mm_over_21": 3,
+              "query_span": "1-20",
+              "seed_7mer_exact": false,
+              "evalue": 9.06235
+            },
+            {
+              "accession": "XR_007086324",
+              "gene": "LOC124907769",
+              "hit_def": "PREDICTED: Homo sapiens uncharacterized LOC124907769 (LOC124907769), ncRNA",
+              "align_len": 16,
+              "identities": 16,
+              "gaps": 0,
+              "effective_mm_over_21": 5,
+              "query_span": "1-16",
+              "seed_7mer_exact": false,
+              "evalue": 2.59641
+            },
+            {
+              "accession": "NM_175911",
+              "gene": "OR2L13",
+              "hit_def": "Homo sapiens olfactory receptor family 2 subfamily L member 13 (OR2L13), transcript variant 1, mRNA",
+              "align_len": 15,
+              "identities": 15,
+              "gaps": 0,
+              "effective_mm_over_21": 6,
+              "query_span": "3-17",
+              "seed_7mer_exact": false,
+              "evalue": 9.06235
+            }
+          ]
+        },
+        "recommended_order": 2
+      }
+    ],
+    "recommended_ranking_qids": [
+      "Cand_4_pos272",
+      "Cand_5_pos452",
+      "Cand_2_pos944",
+      "Cand_3_pos1042",
+      "Cand_1_pos329"
+    ],
+    "top_3_recommended": [
+      "Cand_4_pos272",
+      "Cand_5_pos452",
+      "Cand_2_pos944"
+    ],
+    "legacy_notebook_04_check": {
+      "sequence_rna": "AGACGCCAUCCUGUCAGCAAU",
+      "present_in_notebook_04": true,
+      "exact_hits_in_NM_001613_4": [],
+      "best_mismatches_in_NM_001613_4": 8,
+      "best_pos_1based": 328,
+      "longest_contiguous_match": 8,
+      "status": "OBSOLETA / NÃO CORRESPONDE A NM_001613.4"
+    }
+  }
+}
